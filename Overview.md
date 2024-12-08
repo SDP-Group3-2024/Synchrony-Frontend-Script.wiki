@@ -1,1 +1,1 @@
-Welcome to the Synchrony-Frontend-Script wiki!
+<h1 id="purpose-of-script">Purpose of Script</h1>
