@@ -1,7 +1,7 @@
 ## **Introduction**
 - [Overview](Overview)
   > [Getting Started](Getting-Started)
-  > [FAQ](FAQ)
+  > [Purpose of Script](Purpose-of-Script)
 
 ## **Installation**
 - [System Requirements](System-Requirements)
