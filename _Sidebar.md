@@ -1,7 +1,7 @@
 ## **Introduction**
 - [Overview](Overview)
-- > [Getting Started](Getting-Started)
- > [FAQ](FAQ)
+  > [Getting Started](Getting-Started)
+  > [FAQ](FAQ)
 
 ## **Installation**
 - [System Requirements](System-Requirements)
