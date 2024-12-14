@@ -1,5 +1,3 @@
-# Sidebar
-
 ## **Topic 1: Introduction**
 - [Overview](Overview)
 - [Getting Started](Getting-Started)
