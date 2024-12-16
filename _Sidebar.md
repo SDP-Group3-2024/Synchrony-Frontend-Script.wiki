@@ -1,4 +1,4 @@
-<h1 id="home">Home</h1>
+[https://github.com/SDP-Group3-2024/Synchrony-Frontend-Script/wiki](Home)
 
 ## **Introduction**
 - [Overview](Overview)
