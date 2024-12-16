@@ -1,3 +1,5 @@
+<h1 id="home">Home</h1>
+
 ## **Introduction**
 - [Overview](Overview)
   > [Getting Started](Getting-Started)
