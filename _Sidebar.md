@@ -4,7 +4,7 @@
 
   > [Purpose of Script](Purpose-of-Script)
 
-  > [How it works](How-it-works)
+  > [How It Works](How-It-Works)
 
 ## **Installation**
 - [System Requirements](System-Requirements)
@@ -12,7 +12,13 @@
 - [Configuration](Configuration)
 
 ## **Features**
-- [Test Page](Feature-1)
+- [Test Page](Test-Page)
 
 ## **Functions**
-- [userLogUserExit](Feature-1)
+- [userLogUserExit](userLogUserExit)
+  > [Import Libraries](Import-Libraries)
+
+  > [JSON Breakdown](JSON)
+    > [Event Type](Event-Type)
+
+  > [API Endpoint](API-Endpoint)
