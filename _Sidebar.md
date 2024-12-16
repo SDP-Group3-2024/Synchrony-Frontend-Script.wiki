@@ -1,4 +1,4 @@
-[https://github.com/SDP-Group3-2024/Synchrony-Frontend-Script/wiki](Home)
+[Home](Home)
 
 ## **Introduction**
 - [Overview](Overview)
