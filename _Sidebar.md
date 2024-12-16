@@ -4,6 +4,8 @@
 
   > [Purpose of Script](Purpose-of-Script)
 
+  > [How it works](How-it-works)
+
 ## **Installation**
 - [System Requirements](System-Requirements)
 - [Installation Guide](Installation-Guide)
