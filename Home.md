@@ -2,4 +2,4 @@
 
 **Cloud-based Analytics Platform Development for User Interactions Tracking**
 
-[https://github.com/SDP-Group3-2024/Synchrony-Frontend-Script/wiki/Overview](Overview)
+[Overview](Overview)
