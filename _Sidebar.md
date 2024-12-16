@@ -19,6 +19,5 @@
   > [Import Libraries](Import-Libraries)
 
   > [JSON Breakdown](JSON)
-    > > [Event Type](Event-Type)
 
   > [API Endpoint](API-Endpoint)
