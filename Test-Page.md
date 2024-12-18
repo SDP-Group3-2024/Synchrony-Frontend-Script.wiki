@@ -1,0 +1,3 @@
+![image](https://github.com/user-attachments/assets/e7aba2df-bcc9-44c8-851a-42d240d8ec1a)
+
+For the purposes of testing out the client side, we've setup a test page that will eventually have all of the features that we would like our frontend script to track using event types. From leaving the page to detecting input fields on a form, the goal is to replicate all of the basic functions a user might run into when going through their journey.
