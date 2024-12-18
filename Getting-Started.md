@@ -1,7 +1,7 @@
 **In order to run this application, you must be able to have the following installed:**
 
 * Node.js
-* VS Code
+* Visual Studio Code
 
 **In addition to the programs above, our software uses the following technologies/frameworks:**
 
