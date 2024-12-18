@@ -10,7 +10,6 @@
 
 ## **Installation**
 - [System Requirements](System-Requirements)
-- [Installation Guide](Installation-Guide)
 - [Configuration](Configuration)
 
 ## **Features**
