@@ -5,4 +5,5 @@
 </div>
 
 Pictured from left to right: Julian Setiadi, Keerat Sawhney, Louis Cundari III, Jeffrey Gao, Colin Gorski, Nauman Chaudhary
+
 [Home](Home)
