@@ -19,7 +19,7 @@
 - [userLogUserExit](userLogUserExit)
   > [Import Libraries](Import-Libraries)
 
-  > [Unique User ID (UUID)](Unique-User-ID)
+  > [Unique User ID (UUID)](Unique-User-ID-(UUID))
 
   > [API Endpoint](API-Endpoint)
 
