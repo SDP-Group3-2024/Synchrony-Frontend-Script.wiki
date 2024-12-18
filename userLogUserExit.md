@@ -73,10 +73,14 @@ export default userLogUserExit;
 
 ```
 
-### Purpose
+### Script Breakdown
 
-### [Import Libraries](Import-Libraries)
+***
 
-### [JSON Breakdown](JSON-Breakdown)
+* ### [Import Libraries](Import-Libraries)
 
-### [API Endpoint](API-Endpoint)
+* ### [Unique User ID (UUID)](Unique-User-ID)
+
+* ### [API Endpoint](API-Endpoint)
+
+* ### [JSON Breakdown](JSON-Breakdown)
