@@ -76,3 +76,7 @@ export default userLogUserExit;
 ### Purpose
 
 ### [Import Libraries](Import-Libraries)
+
+### [JSON Breakdown](JSON-Breakdown)
+
+### [API Endpoint](API-Endpoint)
