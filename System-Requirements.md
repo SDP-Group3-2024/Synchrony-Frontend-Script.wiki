@@ -1,0 +1,1 @@
+As mentioned in [Getting Started](Getting-Started), both [Node.js](https://nodejs.org/en) and [Visual Studio Code](https://code.visualstudio.com/) must be installed.
