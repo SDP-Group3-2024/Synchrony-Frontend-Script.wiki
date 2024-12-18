@@ -11,4 +11,4 @@ The useEffect function from the React library is very versatile and useful to ha
 
 ## uuidv4
 
-The general purpose of uuidv4 is to create a unique session
+The general purpose of uuidv4 is to create a unique session ID for the user. This function is a great alternative in comparison to hard coding random unique session IDs for the user for each individual session, and it saves time overall.
