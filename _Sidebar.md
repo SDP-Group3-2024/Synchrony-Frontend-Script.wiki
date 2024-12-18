@@ -19,6 +19,8 @@
 - [userLogUserExit](userLogUserExit)
   > [Import Libraries](Import-Libraries)
 
-  > [JSON Breakdown](JSON)
+  > [Unique User ID (UUID)](Unique-User-ID)
 
   > [API Endpoint](API-Endpoint)
+
+  > [JSON Breakdown](JSON-Breakdown)
