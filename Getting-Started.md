@@ -10,7 +10,7 @@
   * Next.js
 
 * **Cloud Server Side:**
-  * AWS
+  * Amazon Web Services (AWS)
 
 * **Data Analytics Dashboard:**
   * React
